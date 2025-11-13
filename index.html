@@ -28,6 +28,12 @@
     h1{font-size:clamp(1.4rem,2.5vw,2.1rem);color:var(--text);margin:0 0 8px}
     .sub{color:var(--muted);max-width:70ch;margin:6px 0 0}
 
+    .live{margin:22px 0 10px;background:#fff;border-radius:var(--radius-sm);border:1px solid rgba(0,0,0,.06);padding:16px 18px;box-shadow:var(--shadow)}
+    .live h2{margin:0 0 4px;font-size:1.05rem;color:var(--accent)}
+    .live-sub{margin:0 0 10px;font-size:.88rem;color:var(--muted)}
+    .video-wrapper{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px}
+    .video-wrapper iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
     .facts{display:grid;gap:14px;margin:22px 0 8px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
     .fact{background:var(--panel);border:1px solid rgba(0,0,0,.1);border-radius:var(--radius-sm);padding:16px}
     .fact b{display:block;color:var(--accent);margin-bottom:6px;font-size:.9rem}
@@ -46,6 +52,11 @@
     details summary{cursor:pointer;color:var(--accent)}
     details summary:hover{text-decoration:underline}
 
+    .inline-media{margin-top:10px}
+    .inline-media img{width:100%;height:auto;border-radius:8px;display:block}
+    .inline-caption{font-size:.8rem;color:var(--muted);margin-top:4px}
+    .inline-media-grid{margin-top:10px;display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))}
+
     .note{color:var(--muted);font-size:.85rem;margin-top:20px;text-align:center}
 
     .firma{margin-top:24px;text-align:center;font-size:.9rem;font-weight:700;color:var(--accent);display:flex;flex-direction:column;align-items:center;gap:8px}
@@ -61,6 +72,14 @@
       <h1>Posadas, Misiones · Caso Guirula</h1>
       <p class="sub">Línea de tiempo con los hitos judiciales y testimoniales del expediente por <b>tortura agravada seguida de muerte</b> (2014–2025). Información elaborada para los lectores de <b>Misiones Online</b>.</p>
     </header>
+
+    <section class="live" aria-label="Transmisión en vivo del juicio">
+      <h2>Seguí el juicio en vivo</h2>
+      <p class="live-sub">Transmisión del debate oral por el caso Guirula.</p>
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/5-eH5Boim_k" title="Transmisión en vivo del juicio por el caso Guirula" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </section>
 
     <section class="facts">
       <div class="fact">
@@ -81,6 +100,14 @@
           <span class="chip">C. Servián</span>
           <span class="chip">L. N. Saravia Allosa</span>
         </div>
+      </div>
+      <div class="fact">
+        <b>¿Quién era Carlos Raúl Guirula?</b>
+        <p>Carlos Raúl Guirula era un albañil de 30 años que murió en Posadas como consecuencia de una presunta golpiza policial. Según la autopsia preliminar, falleció por un <b>estallido y hemorragia pulmonar</b>. La reconstrucción del caso señala que aquella noche se negó a pagar una botella de whisky en un hotel y, tras ello, fue brutalmente golpeado.</p>
+        <figure class="inline-media">
+          <img src="https://static.misionesonline.news/wp-content/uploads/2025/11/s_100111_2037_CarlosRau__lGuirula_1r.jpg" alt="Retrato de Carlos Raúl Guirula" loading="lazy" />
+          <figcaption class="inline-caption">Carlos Raúl Guirula, fallecido tras el procedimiento policial investigado en esta causa.</figcaption>
+        </figure>
       </div>
     </section>
 
@@ -116,6 +143,10 @@
         <div class="date">21–22 octubre 2025 <span class="tag">Debate</span></div>
         <h3 class="ttl">Apertura del juicio en el Tribunal Penal N.º 2</h3>
         <p class="body">Las defensas discuten calificaciones; algunos imputados deciden no declarar en la primera jornada.</p>
+        <figure class="inline-media">
+          <img src="https://www.lavozdemisiones.com/wp-content/uploads/2025/10/21.10.25-Juicio-caso-Guirula-dia-1-13-scaled.jpg" alt="Los seis imputados en el banquillo de acusados" loading="lazy" />
+          <figcaption class="inline-caption">Los seis imputados en el banquillo de acusados durante una de las primeras jornadas del juicio.</figcaption>
+        </figure>
       </article>
 
       <article class="item">
@@ -128,6 +159,16 @@
         <div class="date">28 octubre 2025 <span class="tag">Prueba</span></div>
         <h3 class="ttl">Reconstrucción de la madrugada</h3>
         <p class="body">Siete testigos relatan lo ocurrido en el Motel Park. Se sostiene la hipótesis de tortura.</p>
+        <div class="inline-media-grid">
+          <figure class="inline-media">
+            <img src="https://static.misionesonline.news/wp-content/uploads/2023/08/caso-guirula.webp" alt="Reconstrucción del hecho con Guirula en la parte trasera de la camioneta" loading="lazy" />
+            <figcaption class="inline-caption">Reconstrucción del procedimiento: representación de Guirula en la parte trasera de la camioneta policial.</figcaption>
+          </figure>
+          <figure class="inline-media">
+            <img src="https://static.misionesonline.news/wp-content/uploads/2014/08/GUIRULA-GRANDE.jpg" alt="Reconstrucción del hecho con muñeco que simula ser Guirula" loading="lazy" />
+            <figcaption class="inline-caption">Reconstrucción judicial: dos hombres llevan un muñeco que simula ser Guirula hacia el patrullero.</figcaption>
+          </figure>
+        </div>
       </article>
 
       <article class="item">
@@ -140,6 +181,20 @@
         <div class="date">12 noviembre 2025 <span class="tag">Medida</span></div>
         <h3 class="ttl">Prisión preventiva hasta sentencia</h3>
         <p class="body">El tribunal ordena que los seis ex policías esperen detenidos los alegatos y el veredicto. Dos imputados señalan a Tabarez y Escobar por golpes y pisotones; Escobar admite haber “apoyado el pie” sobre la víctima.</p>
+        <figure class="inline-media">
+          <img src="https://misionesopina.com.ar/wp-content/uploads/2025/05/image-162.png" alt="La oficial Lourdes Beatriz Tabarez esposada y escoltada por efectivos policiales" loading="lazy" />
+          <figcaption class="inline-caption">La oficial Lourdes Beatriz Tabarez, una de las imputadas, es escoltada esposada por efectivos de la Policía de Misiones.</figcaption>
+        </figure>
+      </article>
+
+      <article class="item">
+        <div class="date">Noviembre 2025 <span class="tag">Alegatos</span></div>
+        <h3 class="ttl">Audiencias de alegatos en el Tribunal Penal N.º 2</h3>
+        <p class="body">El proceso entra en la etapa de alegatos de las partes antes de la lectura del veredicto.</p>
+        <figure class="inline-media">
+          <img src="https://static.misionesonline.news/wp-content/uploads/2025/11/WhatsApp-Image-2025-11-13-at-09.13.20.jpeg" alt="Audiencia de alegatos por el caso Guirula" loading="lazy" />
+          <figcaption class="inline-caption">Audiencia de alegatos en el Tribunal Penal N.º 2 por el caso Guirula.</figcaption>
+        </figure>
       </article>
 
       <article class="item">
